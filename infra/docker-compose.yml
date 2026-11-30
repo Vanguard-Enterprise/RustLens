@@ -3,7 +3,7 @@
 # infra/rustlens.env.example to infra/rustlens.env once, then edit as needed.
 services:
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     environment:
       POSTGRES_DB: rustlens
       POSTGRES_USER: rustlens
