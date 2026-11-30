@@ -190,7 +190,7 @@ services:
       - "host.docker.internal:host-gateway"
 
   traefik:
-    image: traefik:v3.7
+    image: traefik:v3.8
     command:
       - --providers.file.directory=/etc/traefik/dynamic
       - --providers.file.watch=true
